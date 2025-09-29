@@ -1,12 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { FormularioComponent } from './pedidos/formulario/formulario.component';
+import { ListaComponent } from './pedidos/lista/lista.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true, // <-- necessário se estiver usando standalone
+  imports: [FormularioComponent, ListaComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
 })
-export class AppComponent {
-  title = 'pedido-app';
-}
+export class AppComponent {}

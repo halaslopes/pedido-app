@@ -1,0 +1,27 @@
+<mat-card>
+  <form
+    [formGroup]="pedidoForm"
+    (ngSubmit)="submit()"
+    fxLayout="column"
+    fxLayoutGap="16px"
+  >
+    <mat-form-field appearance="fill">
+      <mat-label>Cliente ID</mat-label>
+      <input matInput formControlName="clienteId" />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Produto ID</mat-label>
+      <input matInput formControlName="produtoId" />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Quantidade</mat-label>
+      <input matInput type="number" formControlName="quantidade" />
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit">
+      Criar Pedido
+    </button>
+  </form>
+</mat-card>
